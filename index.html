@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Shashikanth Chary — Cloud DevOps Engineer</title>
-  <meta name="description" content="Kammari Shashikanth Chary, Cloud DevOps Engineer in Hyderabad. Explore Terraform modules, Kubernetes deployments and Jenkins pipelines for AWS and Google Cloud.">
+  <meta name="description" content="Kammari Shashikanth Chary, Cloud DevOps Engineer in Hyderabad. See how I helped retail teams automate releases, verify environments and reduce production incidents.">
   <meta name="theme-color" content="#f7faff">
   <link rel="canonical" href="https://shashikanth-kammari.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%0A%20%3Cpath%20fill%3D%22%231946dd%22%20d%3D%22m20%202%2018%2010-18%2010L2%2012Z%22%2F%3E%0A%20%3Cpath%20fill%3D%22%235599ff%22%20d%3D%22m2%2017%2018%2010%2018-10v6L20%2033%202%2023Z%22%2F%3E%0A%20%3Cpath%20fill%3D%22%23133198%22%20d%3D%22m2%2027%2018%2010%2018-10-18%2012Z%22%2F%3E%0A%3C%2Fsvg%3E%0A" type="image/svg+xml">
@@ -187,6 +187,57 @@ footer .icon { transform:rotate(180deg); }
   :root { scroll-behavior:auto; }
   *,*::after,*::before { transition:none!important; }
 }
+
+/* Client work and public code examples */
+.outcomes { padding-block:clamp(46px,4.3vw,70px) clamp(40px,4.2vw,64px); border-bottom:1px solid var(--line); }
+.impact-intro { color:var(--text); font-size:clamp(16px,1.4vw,19px); margin-top:13px; line-height:1.55; text-wrap:pretty; }
+.results { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:38px; }
+.results article { padding-inline:clamp(22px,2.3vw,35px); display:grid; grid-template-rows:subgrid; grid-row:span 3; align-items:start; }
+.results article + article { border-left:1px solid var(--line); }
+.results article:first-child { padding-left:0; }
+.results article:last-child { padding-right:0; }
+.results h3 { margin:0 0 14px; font-size:clamp(19px,1.53vw,22px); font-weight:650; line-height:1.3; letter-spacing:-.025em; text-wrap:balance; }
+.results h3 span { display:block; margin:0 0 10px -.04em; color:var(--blue); font-weight:650; font-size:clamp(50px,4.55vw,67px); letter-spacing:-.058em; line-height:1.05; }
+.results p { line-height:1.62; font-size:16px; color:var(--text); text-wrap:pretty; }
+.results strong, .aside-text strong { color:var(--ink); font-weight:650; }
+.results details { margin-top:15px; }
+.results summary { display:inline-flex; align-items:center; gap:8px; color:#1949d9; cursor:pointer; list-style:none; line-height:1.45; font-weight:600; font-size:14px; padding-block:6px; }
+.results summary::-webkit-details-marker { display:none; }
+.results summary::after { content:''; flex:none; width:6px; height:6px; border-right:1.7px solid; border-bottom:1.7px solid; transform:translateY(-2px) rotate(45deg); }
+.results details[open] summary::after { transform:translateY(2px) rotate(225deg); }
+.results summary:focus-visible { outline:3px solid #368aff; outline-offset:4px; border-radius:3px; }
+.results summary:hover { text-decoration:underline; text-underline-offset:4px; }
+.results details p { font-size:15px; margin-top:9px; padding-left:14px; border-left:2px solid #bad0ff; }
+.project { position:relative; }
+.project h3 a::after { content:''; position:absolute; inset:0; border-radius:16px; }
+.project h3 a:focus-visible::after { outline:3px solid #368aff; outline-offset:3px; }
+.project h3 a:hover { color:var(--blue); }
+.file-link { position:relative; display:inline-flex; align-items:center; gap:6px; margin-top:19px; padding-block:2px; font-size:14px; font-weight:550; color:#1949d9; }
+.file-link .icon { width:16px; height:16px; }
+.file-link:hover { text-decoration:underline; text-underline-offset:4px; }
+@media(min-width:851px) and (max-width:1000px) {
+  .topbar { gap:24px; }
+  nav { gap:19px; }
+}
+@media(max-width:850px) {
+  .results { grid-template-columns:1fr; margin-top:22px; }
+  .results article { display:block; grid-row:auto; padding:24px 0; }
+  .results article + article { border:0; border-top:1px solid var(--line); }
+  .results article:last-child { padding-bottom:0; }
+  .results h3 { display:flex; align-items:center; gap:18px; font-size:21px; margin-bottom:13px; }
+  .results h3 span { font-size:46px; margin:0; flex:none; }
+  .results details { margin-top:8px; }
+  .results summary { padding-block:10px; }
+}
+@media(max-width:450px) {
+  .results h3 { gap:14px; font-size:18px; }
+  .results h3 span { font-size:42px; }
+  .results p { font-size:15.5px; }
+}
+@media print {
+  .results details > p { display:block; }
+  .results article, .project { break-inside:avoid; }
+}
 </style>
 </head>
 <body id="top">
@@ -205,6 +256,7 @@ footer .icon { transform:rotate(180deg); }
     <div class="frame topbar">
       <a href="#top" class="brand" aria-label="Shashikanth Chary, home"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%0A%20%3Cpath%20fill%3D%22%231946dd%22%20d%3D%22m20%202%2018%2010-18%2010L2%2012Z%22%2F%3E%0A%20%3Cpath%20fill%3D%22%235599ff%22%20d%3D%22m2%2017%2018%2010%2018-10v6L20%2033%202%2023Z%22%2F%3E%0A%20%3Cpath%20fill%3D%22%23133198%22%20d%3D%22m2%2027%2018%2010%2018-10-18%2012Z%22%2F%3E%0A%3C%2Fsvg%3E%0A" width="34" height="34" alt="">Shashikanth Chary</a>
       <nav id="navigation" aria-label="Main">
+        <a href="#impact">Client impact</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#certifications">Certifications</a>
@@ -219,9 +271,9 @@ footer .icon { transform:rotate(180deg); }
         <div class="profile">
           <p class="eyebrow">Cloud DevOps Engineer</p>
           <h1>Shashikanth<br>Chary<span>.</span></h1>
-          <p class="lead">I build CI/CD pipelines, automate infrastructure with Terraform and run Kubernetes workloads on AWS and Google Cloud.</p>
+          <p class="lead">I help e-commerce teams ship daily updates and keep storefronts online. I work with Kubernetes, Terraform and CI/CD on AWS and Google Cloud.</p>
           <div class="actions">
-            <a class="btn primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="btn primary" href="#impact">View results <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
             <a class="btn secondary" href="https://github.com/Shashikanth-Kammari"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub</a>
           </div>
           <p class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Hyderabad, India</p>
@@ -338,41 +390,75 @@ footer .icon { transform:rotate(180deg); }
 </div>
       </div>
     </div>
+    <section class="frame outcomes" id="impact" aria-labelledby="impact-title">
+      <h2 id="impact-title">Client impact</h2>
+      <p class="impact-intro">I worked with developers, QA engineers and cloud teams on daily releases for two online retailers.</p>
+      <div class="results">
+        <article>
+          <h3><span>40%</span>less manual deployment effort</h3>
+          <p>Release engineers repeated the same steps for each build. I automated builds, artifact publishing and deployments with Jenkins, Python and Bash.</p>
+          <details>
+            <summary>How I simplified builds</summary>
+            <p>I replaced duplicate Jenkins stages with shared pipeline code and parameterized jobs. Build efficiency improved by <strong>30%</strong>. I also published versioned Maven artifacts to Nexus and JFrog Artifactory so the team could trace each release.</p>
+          </details>
+        </article>
+        <article>
+          <h3><span>25%</span>less time verifying environments</h3>
+          <p>Before QA could start testing, the team had to check each new deployment. I automated those checks with Jenkins Build Acceptance Tests.</p>
+          <details>
+            <summary>What I checked before release</summary>
+            <p>I checked that the application could connect to BigQuery, Cloud Spanner, Redis and Cassandra with the right permissions. I also ran smoke tests and reviewed deployment logs before promoting builds to the next environment.</p>
+          </details>
+        </article>
+        <article>
+          <h3><span>20%</span>fewer production incidents</h3>
+          <p>I used Prometheus and Grafana to track container health during rollouts. Alerts and deployment checks helped the team reach <strong>99.9% uptime</strong>.</p>
+          <details>
+            <summary>How I handled failures</summary>
+            <p>When pods kept restarting, I checked memory usage and compared pod logs with application errors. After a fix or an Argo CD rollback, I tested connectivity and confirmed that the affected services had recovered.</p>
+          </details>
+        </article>
+      </div>
+    </section>
     <section class="frame section work" id="projects" aria-labelledby="work-title">
       <div class="section-head">
         <h2 id="work-title">Selected projects</h2>
         <a class="more" href="https://github.com/Shashikanth-Kammari?tab=repositories">All repositories <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="grid">
-        <a class="project" href="https://github.com/Shashikanth-Kammari/terraform-aws-vpc">
+        <article class="project">
           <div class="project-head"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="2.5" width="10" height="8.5" rx="2"/><rect x="2" y="21" width="10" height="8.5" rx="2"/><rect x="20" y="21" width="10" height="8.5" rx="2"/><path d="M16 11v5M7 21v-5h18v5"/></svg><span class="slug">terraform-aws-vpc</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></div>
-          <h3>AWS network module</h3>
-          <p>Provision a VPC with separate public, private and database subnets. Configure routing and optional peering, then reuse the subnet IDs in other modules.</p>
+          <h3><a href="https://github.com/Shashikanth-Kammari/terraform-aws-vpc">AWS network module</a></h3>
+          <p>The module creates separate public, private and database subnets. Other Terraform configurations can reuse the subnet IDs without hard-coding network details.</p>
           <div class="tags"><span>Terraform</span><span>AWS</span><span>VPC</span></div>
-        </a>
-        <a class="project" href="https://github.com/Shashikanth-Kammari/helm-expense">
+          <a class="file-link" href="https://github.com/Shashikanth-Kammari/terraform-aws-vpc/blob/main/vpc.tf">View the VPC module <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
+        <article class="project">
           <div class="project-head"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="m16 2 13 7v14l-13 7-13-7V9zM3 9l13 7 13-7M16 16v14M9 6l13 7v5"/></svg><span class="slug">helm-expense</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></div>
-          <h3>Expense app on Kubernetes</h3>
-          <p>Deploy the frontend, backend, MySQL and NGINX with Helm. Each component has its own chart so changes can be applied independently.</p>
+          <h3><a href="https://github.com/Shashikanth-Kammari/helm-expense">Expense app on Kubernetes</a></h3>
+          <p>Separate Helm charts let a team update the backend without redeploying the frontend, MySQL or NGINX. The backend chart exposes image versions and replica counts as settings.</p>
           <div class="tags"><span>Kubernetes</span><span>Helm</span><span>MySQL</span></div>
-        </a>
-        <a class="project" href="https://github.com/Shashikanth-Kammari/jenkins-shared-libraries">
+          <a class="file-link" href="https://github.com/Shashikanth-Kammari/helm-expense/blob/main/backend/templates/deployment.yaml">View the deployment template <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
+        <article class="project">
           <div class="project-head"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><circle cx="7" cy="6" r="3.5"/><circle cx="25" cy="8" r="3.5"/><circle cx="7" cy="26" r="3.5"/><path d="M7 9.5v13m18-11V13q0 5-6 5h-6q-6 0-6 5"/></svg><span class="slug">jenkins-shared-libraries</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></div>
-          <h3>Reusable Jenkins pipelines</h3>
-          <p>Share Groovy pipeline steps across Node.js projects. Separate workflows handle deployments to Amazon EKS and virtual machines.</p>
+          <h3><a href="https://github.com/Shashikanth-Kammari/jenkins-shared-libraries">Reusable Jenkins pipelines</a></h3>
+          <p>Node.js services can share a Jenkins pipeline instead of maintaining separate build scripts. The EKS workflow builds a Docker image, deploys with Helm and checks the rollout.</p>
           <div class="tags"><span>Jenkins</span><span>Groovy</span><span>CI/CD</span></div>
-        </a>
-        <a class="project" href="https://github.com/Shashikanth-Kammari/k8-ingress">
+          <a class="file-link" href="https://github.com/Shashikanth-Kammari/jenkins-shared-libraries/blob/main/vars/nodejsEKS.groovy">View the Jenkins pipeline <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
+        <article class="project">
           <div class="project-head"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v6m-4-4 4 4 4-4M4 12h24v7H4zM16 19v3m-9 7v-6h18v6M4 26l3 3 3-3m12 0 3 3 3-3"/></svg><span class="slug">k8-ingress</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></div>
-          <h3>Ingress routing on Amazon EKS</h3>
-          <p>Follow an incoming request from an AWS Application Load Balancer to two sample applications using Kubernetes manifests and a traffic flow diagram.</p>
+          <h3><a href="https://github.com/Shashikanth-Kammari/k8-ingress">Ingress routing on Amazon EKS</a></h3>
+          <p>Two sample apps show how an AWS Application Load Balancer routes traffic to Kubernetes services. The diagram and manifests make it easier to trace a request from the load balancer to a pod.</p>
           <div class="tags"><span>Amazon EKS</span><span>Ingress</span><span>ALB</span></div>
-        </a>
+          <a class="file-link" href="https://github.com/Shashikanth-Kammari/k8-ingress/blob/main/app-1/manifest.yaml">View the ingress manifest <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </article>
       </div>
     </section>
     <section class="band" id="skills" aria-labelledby="skill-title">
       <div class="frame section split">
-        <div><h2 id="skill-title">Technical skills</h2><p class="aside-text">I support e-commerce releases from development through production. My work includes deployment checks, rollbacks and incident response.</p></div>
+        <div><h2 id="skill-title">Technical skills</h2><p class="aside-text">I built and optimized <strong>50+ Docker images</strong> for Google Kubernetes Engine and resolved <strong>200+ Jira tickets</strong> involving build failures, access requests and deployment errors.</p></div>
         <dl class="skills">
           <div><dt>Cloud &amp; infrastructure</dt><dd>AWS, Google Cloud, Terraform, CloudFormation, Ansible</dd></div>
           <div><dt>Containers</dt><dd>Docker, Kubernetes, Helm, GKE, Amazon EKS</dd></div>
@@ -396,7 +482,7 @@ footer .icon { transform:rotate(180deg); }
       <div class="frame section">
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">Get in touch<span>.</span></h2>
-        <p>For cloud engineering roles or questions about a project, send me an email.</p>
+        <p>Hiring for a cloud engineering role or working through a release problem? Tell me what your team needs.</p>
         <div class="contact-row">
           <a class="email" href="mailto:shashikanth0312@gmail.com">shashikanth0312@gmail.com</a>
           <button hidden class="copy" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
