@@ -54,6 +54,10 @@ nav a:hover,.secondary:hover,nav a[aria-current] { color:var(--blue); }
 .profile { padding:clamp(51px,4.6vw,72px) 0; z-index:1; }
 .eyebrow { display:flex; align-items:center; gap:12px; color:var(--blue); font:600 13px/1.4 var(--mono); letter-spacing:.11em; text-transform:uppercase; }
 .eyebrow::before { content:""; width:29px; height:2px; background:currentColor; }
+.identity { display:flex; align-items:center; gap:clamp(16px,1.5vw,22px); }
+.portrait { flex:none; width:clamp(78px,7.25vw,100px); height:auto; aspect-ratio:1; border-radius:50%; object-fit:cover; border:4px solid white; box-shadow:0 0 0 1px #c5d6f8,0 4px 14px #21478f1c; }
+.identity .eyebrow::before { display:none; }
+.identity .place { margin-top:6px; gap:5px; }
 h1,h2,h3 { text-wrap:balance; }
 h1 { font-size:clamp(64px,6.9vw,99px); line-height:.96; font-weight:700; letter-spacing:-.038em; margin:21px 0 24px -.055em; }
 h1 span { color:var(--blue); }
@@ -147,7 +151,10 @@ footer .icon { transform:rotate(180deg); }
 @media (max-width:700px) {
   .frame { width:88%; }
   .intro { display:flex; flex-direction:column; }
-  .profile { width:100%; padding:46px 0 0; }
+  .profile { width:100%; padding:34px 0 0; }
+  .portrait { width:clamp(68px,20vw,84px); border-width:3px; }
+  .identity { gap:14px; }
+  .identity .place { margin-top:4px; }
   .eyebrow { font-size:12px; letter-spacing:.095em; }
   h1 { font-size:clamp(49px,13.5vw,77px); line-height:1; margin-block:16px 18px; }
   .lead { width:100%; max-width:530px; }
@@ -172,6 +179,7 @@ footer .icon { transform:rotate(180deg); }
   .contact-link .icon { display:none; }
   .btn { font-size:14px; gap:8px; }
   .section-head { display:grid; }
+  #work-title { font-size:clamp(23px,7.64vw,31px); }
   .contact-row { gap:10px; }
   .copy { padding:7px; }
   .status:not(:empty) { width:100%; }
@@ -269,14 +277,19 @@ footer .icon { transform:rotate(180deg); }
     <div class="hero">
       <div class="frame intro">
         <div class="profile">
-          <p class="eyebrow">Cloud DevOps Engineer</p>
+          <div class="identity">
+            <img class="portrait" src="https://avatars.githubusercontent.com/u/185631924?v=4" width="100" height="100" alt="Shashikanth Chary" referrerpolicy="no-referrer" fetchpriority="high" onerror="this.hidden=true">
+            <div>
+              <p class="eyebrow">Cloud DevOps Engineer</p>
+              <p class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Hyderabad, India</p>
+            </div>
+          </div>
           <h1>Shashikanth<br>Chary<span>.</span></h1>
           <p class="lead">I help e-commerce teams ship daily updates and keep storefronts online. I work with Kubernetes, Terraform and CI/CD on AWS and Google Cloud.</p>
           <div class="actions">
             <a class="btn primary" href="#impact">View results <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
             <a class="btn secondary" href="https://github.com/Shashikanth-Kammari"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub</a>
           </div>
-          <p class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Hyderabad, India</p>
         </div>
         <div class="diagram" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 560" width="660" height="560">
  <title>Cloud deployment infrastructure</title>
@@ -422,7 +435,7 @@ footer .icon { transform:rotate(180deg); }
     </section>
     <section class="frame section work" id="projects" aria-labelledby="work-title">
       <div class="section-head">
-        <h2 id="work-title">Selected projects</h2>
+        <h2 id="work-title">Cloud &amp; DevOps Projects</h2>
         <a class="more" href="https://github.com/Shashikanth-Kammari?tab=repositories">All repositories <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="grid">
